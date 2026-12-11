@@ -1,5 +1,1 @@
-this old code is buns
-
-me and my irl friend worked on it
-
-have fun
+this source is from the opiumware
